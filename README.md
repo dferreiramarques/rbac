@@ -67,6 +67,10 @@ The diagram is not included in the PDF. Copy it from **Export → SVG** or **Exp
 - The six permission types (View, Create, Edit, Delete, Approve, Export) are fixed.
 - Data lives in one browser. There is no sync or multi-user editing.
 
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://dferreiramarques.github.io/rbac/privacy.html>
+
 ## License
 
 MIT
